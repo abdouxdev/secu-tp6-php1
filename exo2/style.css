@@ -1,0 +1,15 @@
+/* Styles complémentaires.
+   Les couleurs imposées (fond des lignes) restent inline dans le HTML,
+   car l'énoncé exige des CSS inline pour celles-ci. */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 4px 8px;
+}

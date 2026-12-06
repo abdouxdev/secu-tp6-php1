@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice 2 - Monitoring de serveurs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <table id="table1" border="1">
+        <tr>
+            <th>Serveur</th>
+            <th>CPU%</th>
+            <th>RAM%</th>
+            <th>Status</th>
+            <th>Score</th>
+            <th>État</th>
+        </tr>
+        {{ROWS}}
+    </table>
+
+    <h2>Résumé</h2>
+    <p id="total_online_servers">Serveurs online: {{TOTAL_ONLINE}}</p>
+    <p id="moy_scores">Score moyen: {{MOY_SCORES}}</p>
+    <p id="best_serv">Meilleur serveur: {{BEST_SERV}} ({{BEST_SCORE}})</p>
+</body>
+</html>
